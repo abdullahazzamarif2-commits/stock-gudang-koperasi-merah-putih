@@ -1,0 +1,36 @@
+[
+  {
+    "no_transaksi": "TRX-0001",
+    "tanggal": "2026-06-13T21:57:27.832243",
+    "items": [
+      {
+        "kode": "BRG-014",
+        "nama": "Biskuit Kaleng 400g",
+        "satuan": "Kaleng",
+        "harga_jual": 48000,
+        "qty": 1,
+        "subtotal": 48000
+      }
+    ],
+    "total": 48000,
+    "bayar": 50000,
+    "kembalian": 2000
+  },
+  {
+    "no_transaksi": "TRX-0002",
+    "tanggal": "2026-06-13T21:57:48.471889",
+    "items": [
+      {
+        "kode": "BRG-001",
+        "nama": "Beras Premium 5kg",
+        "satuan": "Karung",
+        "harga_jual": 75000,
+        "qty": 1,
+        "subtotal": 75000
+      }
+    ],
+    "total": 75000,
+    "bayar": 75000,
+    "kembalian": 0
+  }
+]
